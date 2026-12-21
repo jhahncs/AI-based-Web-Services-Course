@@ -106,3 +106,11 @@
 - 스펙 검증(2026-12-20): 최신 리비전 2026-07-28부터 무상태(stateless)로 전환되어 옛 `initialize` 핸드셰이크 대신 요청 `_meta`와 `server/discover`를 쓰고 sampling·roots·logging은 deprecated. 동영상은 개념 중심으로 가르치고 세부 절차는 5주차에 고정 SDK 버전으로 확인한다.
 - 2·3주차 도구 명세 카드를 primitive 표(설계도 v0)로 변환해 5주차 첫 구현의 입력으로 삼고, 8주차 발표에서 변경 과정을 설명하게 한다. 산출물은 완료 여부로 확인(제안).
 - Ahn 결정 필요: 신규 없음. 기존 미결정(LLM API 정책, 팀 규모·구성 방식, 팀 저장소 공개 범위, 미니 프로젝트 형태) 그대로.
+
+## 5주차 첫 MCP 서버 실습 강의안 (Day 7, 2026-12-21)
+상세 강의안: [materials/week05-first-mcp-server.md](materials/week05-first-mcp-server.md)
+- 동영상 75분: 설계도 v0에서 tool 고르기 10분, uv 프로젝트와 SDK 설치 15분, 첫 도구 작성(`MCPServer`+`@mcp.tool()`) 20분, `mcp.run()` stdio 실행과 Inspector 연결 15분, 오류 응답 맛보기와 강의실 안내 15분.
+- 강의실 75분(팀 활동): 확인·환경 점검 10분, 예제 서버 따라 만들기 20분, 설계도 v0의 읽기 도구 1–2개 팀 구현 25분, PR 병합·README 기록 15분, 마무리 5분. 주차 산출물: 팀 `server.py`, 병합된 PR, 실행 방법·도구 목록이 적힌 README.
+- SDK 검증(2026-12-21): 공식 SDK v2(로컬 설치 2.4.0)에서 `from mcp.server import MCPServer`, `@mcp.tool()`(괄호 있음), 타입 힌트·기본값·docstring에서 입력 스키마와 도구 설명 생성, `mcp.run()` 기본 stdio를 웹 검색과 로컬 실행(인메모리 클라이언트+Inspector CLI)으로 확인. 일반 예외는 메시지가 모델에 전달되지 않고 `ToolError`를 던져야 메시지가 실리는 것도 실행으로 확인해 6주차 소재로 예고했다. stdio에서 `print()` 금지(stdout이 프로토콜 채널)를 명시했다.
+- 예제 코드는 제주 권역별 관광지 도구 2개(`list_places`, `recommend_place`)로, 실행 검증 완료. resources/prompts 구현은 7주차로 미루고, 이번 주는 설계도 v0의 tool을 동작하는 코드로 바꾸는 데 집중한다. 산출물은 완료 여부로 확인(제안).
+- Ahn 결정 필요: 신규 없음. 기존 미결정(LLM API 정책, 팀 규모·구성 방식, 팀 저장소 공개 범위, 미니 프로젝트 형태) 그대로. Inspector만으로 실습이 끝나 LLM API 정책 없이도 5주차 진행 가능.
