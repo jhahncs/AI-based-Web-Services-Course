@@ -25,3 +25,4 @@
 - 2026-12-27 Ahn 결정: LLM API 키는 학과/강의 예산으로 공용 키 제공, 학생 개인 키 요구 안 함. syllabus·트래커 반영. 이로써 기존 미결정 항목 모두 확정. 남은 준비: 제공 업체·모델, 팀별 사용량 한도, 키 배포·교체 절차(개강 전).
 - Day 13 (2026-12-27): 11주차 원격 MCP 서버 강의안 작성(Streamable HTTP 무상태 구조·헤더 미러링, `mcp.run(transport="streamable-http")` 전환, OAuth 2.1 인가 개요·Origin 검증, 구조화 로그와 배포 체크리스트, 다른 팀 교차 접속) + 슬라이드 백필 3주차(동영상 10장·강의실 7장) 제작·검증. MCP 스펙·SDK 사실 웹 검색, 예제 서버 로컬 실행 검증(tools/list·tools/call 200, 잘못된 Origin 403) 완료. 다음: 12주차 지식그래프/GraphRAG를 MCP 도구로 강의안 + 4주차 슬라이드 백필. 보고: [reports/2026-12-27-day13.md](reports/2026-12-27-day13.md)
 - 2026-12-27 Ahn 결정: 11주차 실제 공개 배포(HTTPS URL)까지 필수. 11주차 자료·실러버스·트래커 반영. 개강 전 준비: 배포 플랫폼·계정·비용 부담 방식.
+- 2026-12-27 Ahn 결정: 배포 플랫폼 Render 기본 + Railway 백업, 팀별 계정. 플랫폼 메모를 materials/week11-deploy-platform-note.md로 저장소에도 반영.
