@@ -15,8 +15,8 @@ muse가 쓰는 강의 기획 노트(`materials/`)와 별개로, 수업에서 바
 
 | 주차 | GitHub 기능 | 팀 저장소에서 하는 실습 |
 |---|---|---|
-| 1 | 저장소, commit, push, README | 개인 저장소 첫 커밋 |
-| 2 | 브랜치, PR 리뷰, 이슈, Projects 보드, 브랜치 보호(Rulesets) | main 보호 규칙, 카드마다 이슈, `Closes #번호`로 PR 연결 |
+| 1 | 개념(저장소, 세 구역, 커밋, push·pull)과 VS Code 9단계 | 개인 저장소를 만들어 Clone, 첫 커밋, Sync, 웹에서 고친 내용 받기 |
+| 2 | 브랜치·PR 개념과 VS Code 9단계(브랜치 만들기 ~ 충돌 풀기), PR 리뷰, 이슈, Projects 보드, 브랜치 보호(Rulesets) | main 보호 규칙, 카드마다 이슈, `Closes #번호`로 PR 연결 |
 | 3 | GitHub Actions 첫 워크플로 | pytest 자동 실행, 일부러 실패시킨 뒤 통과시키기, 필수 상태 체크 |
 | 4 | PR·이슈 템플릿, Actions 검사 추가 | 설계도 v0 형식 검사 스텝 |
 | 5–7 | 필수 상태 체크 확장 | MCP 서버 테스트가 통과해야 병합 |
